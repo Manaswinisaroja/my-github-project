@@ -1,1 +1,1 @@
-README updated by both main and Feature A branches.Temporary content
+README updated by both main and Feature A branches.
