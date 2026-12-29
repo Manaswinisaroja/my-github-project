@@ -1,1 +1,1 @@
-print("Debug statement")
+x = 10
